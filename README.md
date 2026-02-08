@@ -45,15 +45,4 @@
 - MISUO_Sales_Analysis.xlsx → الـPivot Tables + Charts
 
 ### كيف تشغل
-1. افتح MISUO_Sales_Analysis.xlsx
-2. Refresh كل الـPivots (Right-click → Refresh)
-3. استخدم الـSlicers لو موجودة
 
-### ملاحظات أخيرة
-كل الشغل ده تم في Excel + Power Query بدون Power BI أصلاً.  
-التنظيف أخذ أكثر من 70% من الوقت، لكن النتيجة طلعت insights حقيقية ممكن تستخدمها في شغل أو بورتفوليو.
-
-لو عندك تعليق أو تبغى أضيف حاجة، قول.
-
-عبد الرحمن أحمد  
-Data Enthusiast – Cairo  
