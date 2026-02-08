@@ -43,6 +43,3 @@
 - MISUO_Sales_Raw.xlsx → الداتا الخام (الفوضى)
 - MISUO_Sales_Cleaned.xlsx → بعد Power Query
 - MISUO_Sales_Analysis.xlsx → الـPivot Tables + Charts
-
-### كيف تشغل
-
