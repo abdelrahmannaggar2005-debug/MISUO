@@ -1,5 +1,8 @@
 # MISUO Sales Analysis – Excel + Power Query
 
+<img width="1844" height="877" alt="Screenshot 2026-02-15 133729" src="https://github.com/user-attachments/assets/7cb869e6-84f4-46d4-af82-881ba39e551b" />
+
+
 تحليل مبيعات شركة أثاث (MISUO) باستخدام **Excel فقط** (Power Query + Pivot Tables)
 
 ### الوضع قبل التنظيف (الداتا الخام كانت كارثة)
